@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Unit conversion tool</string>
+    <string name="headerTextBoxString">Unit conversion tool</string>
+    <string name="convertButtonString">Convert</string>
+    <string-array name="unitSelectorSpinnerStrings">
+        <item>Currency</item>
+        <item>Fuel Efficiency</item>
+        <item>Distance</item>
+        <item>Temperature</item>
+    </string-array>
+</resources>
